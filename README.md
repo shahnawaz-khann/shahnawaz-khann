@@ -1,6 +1,6 @@
 # Hi there, I'm Shahnawaz Khan 👋
 
-## Software Engineer | Learning Data Science and ML
+## Full-Stack & Backend Development | Distributed Systems | Java | JavaScript | React | Node.js | Express.js | MongoDB | PostgreSQL | AWS | Docker | Git | RabbitMQ | Redis
 - 🔭 Building full-stack and backend systems with a focus on clean design and maintainability.
 - 🌱 Studying Data Science and applying ML concepts where they add practical value.
 - 🔧 Improving problem-solving, data structures, system design fundamentals, and core engineering skills.
